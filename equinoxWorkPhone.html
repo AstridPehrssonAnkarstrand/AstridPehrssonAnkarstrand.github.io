@@ -1,0 +1,268 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Equinox: Homecoming - Astrid Pehrsson Ankarstrand | Tech & UI/UX Designer</title>
+    <link rel="stylesheet" href="projectStyle.css">
+    <script type="text/javascript" src="app.js" defer></script>
+    <script src="https://kit.fontawesome.com/ccef3511e1.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav>
+        <a href="index.html" class="logo">
+            <h5>
+                ASTRID PEHRSSON ANKARSTRAND
+            </h5>
+            <h6>| TECHNICAL & UI/UX DESIGNER</h6>
+        </a>
+        <ul id="navbar">
+            <li><i class="fa-solid fa-xmark button close" onclick="CloseNavbar()" aria-label="close sidebar"></i></li>
+            <li><a href="index.html" onclick="CloseNavbar()">PROJECTS</a></li>
+            <li><a href="resume.html" onclick="CloseNavbar()">RESUME</a></li>
+            <li><a href="about.html" onclick="CloseNavbar()">ABOUT ME</a></li>
+            <li><a href="contact.html" onclick="CloseNavbar()">CONTACT</a></li>
+        </ul>
+        <i class="fa-solid fa-bars button open" onclick="OpenNavbar()" aria-label="open sidebar"></i>
+    </nav>
+
+    <div id="overlay" onclick="CloseNavbar()" aria-hidden="true"></div>
+
+    <div id="modal" class="modal no-display">
+        <img id="modal-img" src="images/gradproj/gradproj_radial.gif">
+    </div>
+
+    <main>
+        <div class="header equinox">
+            <img class="center" src="images/equinox/Equinox_Keyart_MainLogo_Assembly.png" style="height:200px;" alt="Equinox: Homecoming Title text">
+        </div>
+
+        
+
+        <div class="fairway">
+
+            <!-- Phone -->
+            <div class="margin-top-large">
+
+                <div class="two-column-layout">
+                    <h1>PHONE & APPS</h1>
+                    <p>
+                        The Phone is a half screen menu containing apps with different gameplay purposes.
+                        The player still has control of their character whilst this menu is open.
+                    </p>
+                </div>
+
+                <!--<div class="divide-line"></div>-->
+            </div>
+
+            <!--Club Emblem-->
+            <div class="wrapper outer">
+
+                <h2>PLAYER CUSTOMIZATION</h2>
+                <div class="divide-line"></div>
+
+                <div class="two-column-layout">
+                    <img src="images/equinox/equinox_clubemblem_edit.gif">
+                    <div>
+                        <h3 class="margin-bottom-small">RIDING CLUB EMBLEM</h3>
+                        <p>
+                            Players can create or join riding clubs to be social.
+                            The riding club emblem can be customized by the club leader.
+                        </p>
+                        <div class="divide-line"></div>
+                        <h5 class="margin-bottom-small">CUSTOMIZATION OPTIONS</h5>
+                        <p>
+                            The player can customize the front shape, back shape and back pattern.
+                            <br><br>
+                            Colors are picked from a preselected palette,
+                            with the additional option to adjust the brightness.
+                            The colors for front and back shape are separate.
+                        </p>
+
+                        <div class="divide-line"></div>
+
+                        <h6 class="margin-bottom-small">CLUB EMBLEM</h6>
+                        <p>
+                            The club emblem itself is a separate widget that gets updated with what to display.
+                            The icon is a dynamic material.
+                        </p>
+                        <br>
+                        <p>
+                            The back shape's brightness has a minimum cap to avoid the color becoming a solid black like the background.
+                        </p>
+
+                    </div>
+                </div>
+
+                <div class="divide-line"></div>
+
+                <div class="two-column-layout">
+                    <div>
+                        <h3 class="margin-bottom-small">PLAYER PROFILE</h3>
+                        <p>
+                            Players can customize their own avatar and banner which is displayed on their profile.
+                            The player avatar is also displayed in many other different places where player information is shown.
+                            <br><br>
+                            Example: friendslist and riding club memberslist.
+                        </p>
+                        <div class="divide-line"></div>
+                        <h4 class="margin-bottom-small">CUSTOMIZATION OPTIONS</h4>
+                        <p>
+                            The player can customize their avatar icon, avatar frame and banner pattern.
+                            <br><br>
+                            Colors are picked from a preselected palette,
+                            with the additional option to adjust the saturation and brightness.
+                            The colors for avatar frame and banner are separate.
+                        </p>
+
+                        <div class="divide-line"></div>
+
+                    </div>
+                    <img src="images/equinox/equinox_playeredit.gif">
+                </div>
+
+            </div>
+
+            <!--Task App-->
+            <div class="wrapper outer">
+                <h2>TASK APP</h2>
+                <div class="divide-line"></div>
+
+                <p>
+                    Equinox: Homecoming has Weekly Tasks the player can complete for rewards.
+                    Previously the tasks where listed in the Compendium menu
+                    under Main Quests and Side Quests.
+                    Weekly Tasks are however different from the normal quests and so should be separated out into
+                    it's own menu, an app on the phone.
+                </p>
+
+                <div class="divide-line"></div>
+
+                <div class="two-column-layout">
+                    <img src="images/equinox/equinox_taskapp_before.png">
+                    <div>
+                        <h4 class="margin-bottom-small">WEEKLY TASKS IN COMPENDIUM MENU</h4>
+                        <p>
+                            Weekly tasks distinctions from quests:
+                        </p>
+                        <ul>
+                            <li><p>Tasks needs to be manually accepted by the player.</p></li>
+                            <li><p>The player can have a maximum of four tasks at a time, and has a weekly limit of how many can be given.</p></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="divide-line"></div>
+
+                <div class="two-column-layout">
+                    <div>
+                        <h4 class="margin-bottom-small">WEEKLY TASKS APP</h4>
+                        <p>
+                            Tasks can now be viewed, accepted and tracked in the tasks app.
+                        </p>
+                    </div>
+                    <img src="images/equinox/equinox_taskapp_track.gif">
+                </div>
+
+            </div>
+
+            <!--Travel App-->
+            <div class="wrapper outer">
+                <div class="two-column-layout">
+                    <div>
+                        <h2>TRAVEL APP</h2>
+                        <div class="divide-line"></div>
+
+                        <p>
+                            The travel app lets the player view all the fast travel locations and teleport to the ones they have unlocked.
+                            <br><br>
+                            More travel locations can be purchased at certain vendors after the player has reached a high enough
+                            reputation with the NPC's in that area.
+                            <br><br>
+                            Fast Travel can also be done from the map menu.
+                        </p>
+
+                        <div class="divide-line"></div>
+                        <h4 class="margin-bottom-small">LOCKED FAST TRAVEL LOCATIONS</h4>
+                        <p>
+                            Locked Fast Travel locations are listed under the unlocked ones.
+                            Players can see what reputation level they need and the vendor it can be purchased from.
+                        </p>
+                    </div>
+                    <img src="images/equinox/equinox_travelapp.png">
+                </div>
+            </div>
+
+            <!--Friends App-->
+            <div class="wrapper outer">
+                <div class="two-column-layout">
+                    <div>
+                        <h2>FRIENDS APP</h2>
+                        <div class="divide-line"></div>
+
+                        <p>
+                            The friends app shows friends, incoming friend requests and blocked players.
+                            <br><br>
+                            I also implemented a search functionality for finding other players easier.
+                        </p>
+                        <div class="divide-line"></div>
+
+                        <p>
+                            Previously all the above functionality was in the same app in a long list.
+                            For players with a lot of friends it became quite hard to manage.
+                            <br><br>
+                            I implemented pagination for the friendslist and isolated the other functionalities into sub apps.
+                            <br><br>
+                            Players online status is now also displayed and the friendlist gets sorted so online friends are displayed first.
+                        </p>
+                    </div>
+                    <img src="images/equinox/equinox_friendsapp.png">
+                </div>
+            </div>
+
+        </div>
+
+    </main>
+
+    <footer id="contact">
+        <div class="container-footer">
+            <div class="row-footer">
+                <div class="col-footer">
+                    <h4>Contact Me</h4>
+                    <ul>
+                        <li><p><i class="fa-solid fa-envelope"></i> astrid.pehrsson_ankarstrand@hotmail.com</p></li>
+                        <li><p><i class="fa-solid fa-phone"></i> (+46) 073-630 51 53</p></li>
+                        <li><p><i class="fa-solid fa-location-dot"></i> Stockholm, Sweden</p></li>
+                    </ul>
+                    <br><br>
+                    <h4>Social Links</h4>
+                    <div class="social-links">
+                        <a target="_blank" href="https://www.linkedin.com/in/astrid-pehrsson-ankarstrand-2a9680223/"><i class="fa-brands fa-linkedin"></i></a>
+                        <a target="_blank" href="https://astridpehrssonankarstrand.artstation.com"><i class="fa-brands fa-artstation"></i></a>
+                    </div>
+                </div>
+                <div class="col-footer">
+                    <h4>Project Links</h4>
+                    <ul>
+                        <li><a href="equinox.html">Equinox: Homecoming</a></li>
+                        <li><a href="projectLayout.html">Vampower</a></li>
+                        <li><a href="fearOfTheLight.html">Fear of the Light</a></li>
+                        <li><a href="spherewego.html">spHERE WE GO!</a></li>
+                    </ul>
+                </div>
+                <div class="col-footer">
+                    <h4>Prototype Links</h4>
+                    <ul>
+                        <li><a href="gradProj.html">Fishing Minigame</a></li>
+                        <li><a href="chatPrototype.html">Chat Prototype</a></li>
+                        <li><a href="farmPrototype.html">Farm Prototype</a></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
